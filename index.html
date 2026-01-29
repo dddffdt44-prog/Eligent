@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bollywood Star Kissing Star</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY BACKGROUND ANIMATION */
+body{
+    min-height:100vh;
+    background: linear-gradient(-45deg, blue, red, green, pink);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* HERO */
+.hero h1{
+    font-size:3rem;
+    animation: glow 2s infinite alternate;
+}
+@keyframes glow{
+    from{ text-shadow:0 0 10px #fff;}
+    to{ text-shadow:0 0 30px pink;}
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+    animation: typing 4s steps(40) infinite;
+    white-space:nowrap;
+    overflow:hidden;
+    border-right:2px solid #fff;
+    display:inline-block;
+}
+
+@keyframes typing{
+    0%{width:0;}
+    50%{width:100%;}
+    100%{width:0;}
+}
+
+/* CARDS */
+.card{
+    background:rgba(0,0,0,0.3);
+    border-radius:15px;
+    padding:25px;
+    margin:20px auto;
+    max-width:500px;
+    transition:0.4s;
+}
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(255,255,255,0.6);
+}
+
+/* GALLERY */
+.gallery input{
+    margin:20px 0;
+}
+.gallery img{
+    max-width:100%;
+    border-radius:15px;
+    margin-top:15px;
+    animation: fadeIn 1s ease;
+}
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.8);}
+    to{opacity:1; transform:scale(1);}
+}
+
+/* BUTTONS */
+.btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4081;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn:hover{
+    background:#00e5ff;
+    color:#000;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    color:white;
+    text-decoration:none;
+    animation:pulse 1.5s infinite;
+    z-index:1000;
+}
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.7);}
+    70%{box-shadow:0 0 0 20px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* FOOTER */
+footer{
+    padding:20px;
+    background:rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Bollywood Star Kissing Star</h1>
+    <p>Romantic • Cinematic • Stylish Experience</p>
+</section>
+
+<!-- ABOUT -->
+<section>
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            Location:<br>
+            <b>Daya Sagar Village, Panduwa, Prayagraj</b><br><br>
+            A colourful Bollywood-style romantic concept with modern animation.
+        </p>
+    </div>
+</section>
+
+<!-- WORKING -->
+<section>
+    <div class="card">
+        <h2>Working – Kissing Style</h2>
+        <p>
+            Elegant, classy and cinematic romantic presentation.<br>
+            Smooth animations, expressive visuals and Bollywood vibes.
+        </p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <div class="card">
+        <h2>Gallery</h2>
+        <input type="file" accept="image/*" onchange="previewImage(event)">
+        <img id="preview">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+    <button class="btn" onclick="alert('Thank you for visiting!')">
+        Contact Now
+    </button>
+</section>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/910000000000" target="_blank">
+    💬
+</a>
+
+<footer>
+    © 2026 Bollywood Star Kissing Star
+</footer>
+
+<script>
+function previewImage(event){
+    const img = document.getElementById('preview');
+    img.src = URL.createObjectURL(event.target.files[0]);
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bollywood Star Kissing Star</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY BACKGROUND ANIMATION */
+body{
+    min-height:100vh;
+    background: linear-gradient(-45deg, blue, red, green, pink);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+    color:#fff;
+    overflow-x:hidden;
+    position:relative;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* PARTICLES */
+.particle{
+    position:absolute;
+    font-size:16px;
+    opacity:0.8;
+    pointer-events:none;
+    animation: floatUp linear infinite;
+}
+@keyframes floatUp{
+    0%{transform:translateY(0) scale(1);}
+    100%{transform:translateY(-120vh) scale(1.5);}
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    text-align:center;
+    position:relative;
+    z-index:1;
+}
+
+/* HERO */
+.hero h1{
+    font-size:3rem;
+    animation: glow 2s infinite alternate;
+}
+@keyframes glow{
+    from{ text-shadow:0 0 10px #fff;}
+    to{ text-shadow:0 0 30px pink;}
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+    animation: typing 4s steps(40) infinite;
+    white-space:nowrap;
+    overflow:hidden;
+    border-right:2px solid #fff;
+    display:inline-block;
+}
+
+@keyframes typing{
+    0%{width:0;}
+    50%{width:100%;}
+    100%{width:0;}
+}
+
+/* CARDS */
+.card{
+    background:rgba(0,0,0,0.3);
+    border-radius:15px;
+    padding:25px;
+    margin:20px auto;
+    max-width:500px;
+    transition:0.4s;
+}
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(255,255,255,0.6);
+}
+
+/* GALLERY */
+.gallery input{
+    margin:20px 0;
+}
+.gallery img{
+    max-width:100%;
+    border-radius:15px;
+    margin-top:15px;
+    animation: fadeIn 1s ease;
+}
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.8);}
+    to{opacity:1; transform:scale(1);}
+}
+
+/* BUTTONS */
+.btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4081;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn:hover{
+    background:#00e5ff;
+    color:#000;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    color:white;
+    text-decoration:none;
+    animation:pulse 1.5s infinite;
+    z-index:1000;
+}
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.7);}
+    70%{box-shadow:0 0 0 20px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* FOOTER */
+footer{
+    padding:20px;
+    background:rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<!-- PARTICLES -->
+<script>
+const colors = ["#ff69b4","#ff1493","#fff","#ffff00","#00ffff"];
+const symbols = ["❤️","💖","⭐","🌟","✨"];
+
+for(let i=0;i<50;i++){
+    const span = document.createElement("span");
+    span.className = "particle";
+    span.style.left = Math.random()*100+"%";
+    span.style.fontSize = (10+Math.random()*20)+"px";
+    span.style.animationDuration = (5+Math.random()*10)+"s";
+    span.style.opacity = Math.random();
+    span.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+    document.body.appendChild(span);
+}
+</script>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Bollywood Star Kissing Star</h1>
+    <p>Romantic • Cinematic • Stylish Experience</p>
+</section>
+
+<!-- ABOUT -->
+<section>
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            Location:<br>
+            <b>Daya Sagar Village, Panduwa, Prayagraj</b><br><br>
+            A colourful Bollywood-style romantic concept with modern animation.
+        </p>
+    </div>
+</section>
+
+<!-- WORKING -->
+<section>
+    <div class="card">
+        <h2>Working – Kissing Style</h2>
+        <p>
+            Elegant, classy and cinematic romantic presentation.<br>
+            Smooth animations, expressive visuals and Bollywood vibes.
+        </p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <div class="card">
+        <h2>Gallery</h2>
+        <input type="file" accept="image/*" onchange="previewImage(event)">
+        <img id="preview">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+    <button class="btn" onclick="alert('Thank you for visiting!')">
+        Contact Now
+    </button>
+</section>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/910000000000" target="_blank">
+    💬
+</a>
+
+<footer>
+    © 2026 Bollywood Star Kissing Star
+</footer>
+
+<script>
+function previewImage(event){
+    const img = document.getElementById('preview');
+    img.src = URL.createObjectURL(event.target.files[0]);
+}
+</script>
+
+</body>
+</html>
